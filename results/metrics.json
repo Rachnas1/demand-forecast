@@ -1,0 +1,37 @@
+{
+  "train_hours": 17329,
+  "test_hours": 8760,
+  "chosen_model": "Random forest",
+  "validation_mae": {
+    "Ridge regression": 322.86,
+    "Random forest": 221.87,
+    "Gradient boosting": 227.94
+  },
+  "test": {
+    "Same hour yesterday": {
+      "MAE": 366.474,
+      "RMSE": 569.636,
+      "MAPE": 7.803
+    },
+    "Same hour last week": {
+      "MAE": 342.765,
+      "RMSE": 612.778,
+      "MAPE": 7.046
+    },
+    "Ridge regression": {
+      "MAE": 266.416,
+      "RMSE": 404.309,
+      "MAPE": 5.661
+    },
+    "Random forest": {
+      "MAE": 220.7,
+      "RMSE": 391.168,
+      "MAPE": 4.511
+    },
+    "Gradient boosting": {
+      "MAE": 235.482,
+      "RMSE": 417.558,
+      "MAPE": 4.832
+    }
+  }
+}
