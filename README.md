@@ -71,5 +71,3 @@ python -m pytest
 ## Credits
 
 Data: `vic_elec` from [tsibbledata](https://tsibbledata.tidyverts.org/reference/vic_elec.html) by O'Hara-Wild, Hyndman, Wang and Godahewa, downloaded from [skforecast-datasets](https://github.com/skforecast/skforecast-datasets). The dataset is not copied into this repository.
-
-Built with AI assistance from Claude.
